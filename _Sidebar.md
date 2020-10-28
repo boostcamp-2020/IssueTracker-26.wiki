@@ -1,5 +1,3 @@
 <details>
- - asdf
- - asdf
- - asdf
+ <summary>사이드바</summary>
 </details>
