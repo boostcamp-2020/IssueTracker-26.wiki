@@ -5,6 +5,7 @@
   <ul>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1 주차</a></li>
     <li><a href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">2 주차</a></li>
+    <li><a href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">3 주차</a></li>
   </ul>
 </details>
 <details>
