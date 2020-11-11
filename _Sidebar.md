@@ -30,13 +30,13 @@
   <ul>
     <li>
       <a
-        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98"
+        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98"
         >2주차</a
       >
     </li>
     <li>
       <a
-        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98"
+        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98"
         >3주차</a
       >
     </li>
