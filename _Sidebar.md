@@ -42,3 +42,20 @@
     </li>
   </ul>
 </details>
+<details>
+  <summary>컨벤션</summary>
+  <ul>
+    <li>
+      <a
+        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0-&-%EC%BB%A8%EB%B2%A4%EC%85%98#git-%EC%BB%A8%EB%B2%A4%EC%85%98"
+        >Git 컨벤션</a
+      >
+    </li>
+    <li>
+      <a
+        href="https://github.com/boostcamp-2020/IssueTracker-26/wiki/%EC%9D%91%EB%8B%B5%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98"
+        >응답코드 컨벤션</a
+      >
+    </li>
+  </ul>
+</details>
